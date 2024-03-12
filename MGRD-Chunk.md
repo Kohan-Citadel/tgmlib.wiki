@@ -32,7 +32,7 @@ The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A
 | 0x3 |	![0x3](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/47e558a7-4c19-46c1-a72e-a7d86ef68ba2) |
 | 0x4 |	![0x4](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/93cb430b-cf79-4d3b-99e4-2b49fe486f0f) |
 | 0x5 |	![0x5](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/396ba3f1-32ed-465b-95a1-7d3e532ad49e) |
-| 0x6 |	|
+| 0x6 |	![0x6](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/8efaca0a-7c03-4e3f-89fc-451632235bdc) |
 | 0x7 |	![0x7](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/4b3c8c95-829b-4b96-b5d5-523c78b5e3b0) |
 | 0x8 |	![0x8](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/eaf0817a-39a5-4f6b-ba41-b330826b783f) |
 | 0x9 |	![0x9](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/2184836c-ddda-4279-af33-89219a587fd0) |
@@ -44,11 +44,7 @@ The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A
 | 0xF | ![0xF](https://github.com/Kohan-Citadel/tgmlib/assets/44327463/f32cd7df-8aa8-4e3a-80d7-f2851ccfb588) |
 
 </td></tr> </table>
-Each terrain type has a 4-bit value
 
-
- 
 This list is sorted in the order the terrain types are shown in the map editor.
 
-There are 16 unique patterns of terrain, represented by a 4-bit value:
 
