@@ -1,7 +1,7 @@
-The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A tile is stored as two bytes, with the first byte encoding the two terrain types comprising the tile, and the second byte encoding how the tile is divided visually between the terrain types.
+The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A tile is stored as two bytes, with the first byte encoding the two terrain types comprising the tile, and the second byte encoding which terrain type to show on the minimap and how the tile is divided visually between the terrain types.
 
 <table>
-<tr><th>Byte 1: Terrain Types</th><th>Byte 2: Visual Layout</th></tr>
+<tr><th><p>Byte 1: Terrain Types<br>(Sorted to match order in Editor)</p></th><th>Byte 2: Minimap Display</th><th>Byte 2: Visual Layout</th></tr>
 <tr><td>
 
 | 4-bit code | terrain type |
@@ -21,6 +21,27 @@ The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A
 | 0x9 |	snow Forest |
 | 0xA |	Snow Mountain |
 | 0xB |	Water |
+
+</td><td>
+
+| 4-bit code | Terrain displayed |
+| :---: | :---: |
+| 0x0 | 1st Terrain |
+| 0x1 |	1st Terrain |
+| 0x2 |	1st Terrain |
+| 0x3 |	1st Terrain |
+| 0x4 |	2nd Terrain |
+| 0x5 |	2nd Terrain |
+| 0x6 |	2nd Terrain |
+| 0x7 |	2nd Terrain |
+| 0x8 | 1st Terrain |
+| 0x9 |	1st Terrain |
+| 0xA |	1st Terrain |
+| 0xB |	1st Terrain |
+| 0xC |	2nd Terrain |
+| 0xD |	2nd Terrain |
+| 0xE |	2nd Terrain |
+| 0xF |	2nd Terrain |
 
 </td><td>
 
@@ -45,6 +66,8 @@ The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A
 
 </td></tr> </table>
 
-This list is sorted in the order the terrain types are shown in the map editor.
+**Setting the minimap display value to 0x0, 0x4, 0x8, or 0xC while the visual layout is 0x0 will cause the tile to behave oddly when overwriting it using the in-game editor and will lead to crashes in most cases**
+
+
 
 
