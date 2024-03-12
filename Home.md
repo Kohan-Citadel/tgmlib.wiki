@@ -1,0 +1,32 @@
+Welcome to the tgmlib wiki!
+This is very much a work in progress, so this information is incomplete and subject to change.
+
+The first section of this project consists of decoding and parsing .TGM files, the format used for Kohan: Ahriman's Gift maps and saved games.
+Like all of the proprietary file formats used by the game, .TGM is built on the [Interchange File Format (IFF)](https://en.wikipedia.org/wiki/Interchange_File_Format), so the data is stored in a series of named chunks. Each chunk consists of a four character identifier, followed by a big-endian int32 containing the offset to the end of the chunk. The following is a list of the chunks in a .TGM, and what they are for:
+1. FORM - Declares the specific type of IFF file, as well as the size
+2. HEDR - Contains 12 bytes of data that are both required and the same across all .TGMs
+3. GVER - Contains a string detailing the version of the game the .TGM was created with (primarily for loading save games)
+4. EDTR - Contains the map name and description, and other data displayed when selecting a map in multiplayer/custom scenario. Contains data for all the Kingdoms, Teams, and Players in the map.
+5. MPST - Unknown
+6. MGRD - Contains the terrain types of each map tile
+7. RADR - Unknown
+8. FTRS - Contains a list of all the Features present in the map
+9. FIDX - Unknown
+10. CMPG - Unknown
+11. TECH - Contains a list of technologies known by each player
+12. GAME - Unknown
+13. SIM  - (4th character is a space) Unknown
+14. MMGR - Unknown
+15. TYPE - Contains a list of each graphical object loaded, along with its type(s). Objects in the OBJS chunk each have an index value pointing to the matching object type in this chunk.
+16. HROS - Contains a list of all loaded heroes at each experience level
+17. PLRS - Contains data for each Player (including Independent)
+18. OBJS - Contains a list of every Building or Company on the map, with all of its associated data
+19. OIDX - Unknown
+20. TRGS - Contains Game Triggers
+21. SAIP - Unknown
+22. SAIM - Unknown
+23. TRTY - Unknown
+24. QLOG - Unknown
+25. DLIS - Unknown
+26. ONMS - Unknown
+27. MLOG - Contains plain-text logs from the map editor
