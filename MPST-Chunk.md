@@ -1,0 +1,2 @@
+The MPST Chunk is always 72 bytes long, and contains map editor data statistics. Only the map dimensions are required; the rest of the chunk can be nulled without preventing the map from loading.
+The map dimensions are each stored in a little-endian int32, located at 0x04 and 0x08 from the IFF chunk offset.
