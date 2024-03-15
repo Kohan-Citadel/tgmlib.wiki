@@ -1,0 +1,1 @@
+The RADR chunk only contains 4 bytes of data, after the IFF header, and it is always ```0x 02 00 00 00``` in maps & save games. Maps will still load correctly with it set to other values, but the game will crash with a ```0-size unit overlay buffer error``` if it is set to 1.
