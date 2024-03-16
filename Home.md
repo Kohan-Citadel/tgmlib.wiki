@@ -7,7 +7,7 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 2. HEDR - Contains 12 bytes of data that are both required and the same across all .TGMs
 3. GVER - Contains a string detailing the version of the game the .TGM was created with (primarily for loading save games)
 4. EDTR - Contains the map name and description, and other data displayed when selecting a map in multiplayer/custom scenario. Contains data for all the Kingdoms, Teams, and Players in the map.
-5. MPST - Unknown
+5. [[MPST|MPST Chunk]] - Map Editor Statistics
 6. [[MGRD|MGRD Chunk]] - Contains the terrain types of each map tile
 7. [[RADR|RADR Chunk]] - Unknown
 8. [[FTRS|FTRS Chunk]] - Contains a list of all the Features present in the map
