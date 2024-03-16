@@ -9,8 +9,8 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 4. EDTR - Contains the map name and description, and other data displayed when selecting a map in multiplayer/custom scenario. Contains data for all the Kingdoms, Teams, and Players in the map.
 5. MPST - Unknown
 6. [[MGRD|MGRD Chunk]] - Contains the terrain types of each map tile
-7. RADR - Unknown
-8. FTRS - Contains a list of all the Features present in the map
+7. [[RADR|RADR Chunk]] - Unknown
+8. [[FTRS|FTRS Chunk]] - Contains a list of all the Features present in the map
 9. FIDX - Unknown
 10. CMPG - Unknown
 11. TECH - Contains a list of technologies known by each player
