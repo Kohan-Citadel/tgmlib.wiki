@@ -1,0 +1,1 @@
+The FIDX chunk starts with an 8-byte IFF header, followed by a little-endian (LE) uint32 holding the number of Features in the [[FTRS chunk]]. The rest of the chunk is comprised of one LE uint32 per Feature, holding the length in bytes of the Feature (usually either 18 or 22).
