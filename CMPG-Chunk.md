@@ -1,0 +1,1 @@
+This chunk is only used in Campaign saved games, and as such is very low priority for researching.
