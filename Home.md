@@ -9,10 +9,10 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 4. EDTR - Contains the map name and description, and other data displayed when selecting a map in multiplayer/custom scenario. Contains data for all the Kingdoms, Teams, and Players in the map.
 5. [[MPST|MPST Chunk]] - Map Editor Statistics
 6. [[MGRD|MGRD Chunk]] - Contains the terrain types of each map tile
-7. [[RADR|RADR Chunk]] - Unknown
+7. [[RADR|RADR Chunk]] - Not Required
 8. [[FTRS|FTRS Chunk]] - Contains a list of all the Features present in the map
-9. FIDX - Unknown
-10. CMPG - Unknown
+9. FIDX - Not Required
+10. CMPG - Not Required
 11. TECH - Contains a list of technologies known by each player
 12. GAME - Unknown
 13. SIM  - (4th character is a space) Unknown
@@ -21,12 +21,12 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 16. HROS - Contains a list of all loaded heroes at each experience level
 17. PLRS - Contains data for each Player (including Independent)
 18. OBJS - Contains a list of every Building or Company on the map, with all of its associated data
-19. OIDX - Unknown
+19. OIDX - Not Required
 20. TRGS - Contains Game Triggers
-21. SAIP - Unknown
-22. SAIM - Unknown
-23. TRTY - Unknown
-24. QLOG - Unknown
-25. DLIS - Unknown
-26. ONMS - Unknown
-27. MLOG - Contains plain-text logs from the map editor
+21. SAIP - Not Required
+22. SAIM - Not Required
+23. TRTY - Not Required
+24. QLOG - Not Required
+25. DLIS - Not Required
+26. ONMS - Not Required
+27. MLOG - Not Required; Contains plain-text logs from the map editor
