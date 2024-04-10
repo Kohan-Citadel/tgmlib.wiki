@@ -1,4 +1,4 @@
-The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A tile is stored as two bytes, with the first byte encoding the two terrain types comprising the tile, and the second byte encoding which terrain type to show on the minimap and how the tile is divided visually between the terrain types.
+The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A tile is stored as two bytes, with the first byte encoding the two terrain types comprising the tile, and the second byte encoding which terrain type to show on the minimap and how the tile is divided visually between the terrain types, as well as whether or not units can walk across it.
 
 <table>
 <tr><th><p>Byte 1: Terrain Types<br>(Sorted to match order in Editor)</p></th><th>Byte 2: Minimap Display</th><th>Byte 2: Visual Layout</th></tr>
@@ -24,12 +24,12 @@ The MGRD chunk, short for Map Grid, is a list containing each tile of the map. A
 
 </td><td>
 
-| 4-bit code | Terrain displayed |
-| :---: | :---: |
+| 4-bit code | Terrain displayed | Blocking? |
+| :---: | :---: | :---: |
 | 0x0 | 1st Terrain |
-| 0x1 |	1st Terrain |
+| 0x1 |	1st Terrain | No |
 | 0x2 |	1st Terrain |
-| 0x3 |	1st Terrain |
+| 0x3 |	1st Terrain | Yes |
 | 0x4 |	2nd Terrain |
 | 0x5 |	2nd Terrain |
 | 0x6 |	2nd Terrain |
