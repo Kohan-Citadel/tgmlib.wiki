@@ -11,11 +11,11 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 6. [[MGRD|MGRD Chunk]] - Contains the terrain types of each map tile
 7. [[RADR|RADR Chunk]] - Not Required
 8. [[FTRS|FTRS Chunk]] - Contains a list of all the Features present in the map
-9. FIDX - Not Required
-10. CMPG - Not Required
+9. [[FIDX|FIDX Chunk]] - Not Required
+10. [[CMPG|CMPG Chunk]] - Not Required
 11. TECH - Contains a list of technologies known by each player
-12. GAME - Unknown
-13. SIM  - (4th character is a space) Unknown
+12. [[GAME|GAME Chunk]] - Contains a list of all editor IDs in use
+13. [[SIM |SIM· Chunk]] - (4th character is a space) Unknown
 14. MMGR - Unknown
 15. TYPE - Contains a list of each graphical object loaded, along with its type(s). Objects in the OBJS chunk each have an index value pointing to the matching object type in this chunk.
 16. HROS - Contains a list of all loaded heroes at each experience level
