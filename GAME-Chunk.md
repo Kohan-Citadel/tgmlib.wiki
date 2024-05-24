@@ -3,4 +3,6 @@ Following the 8-byte IFF header, there is a little-endian (LE) int32 storing the
 
 Next is a block of 0x8000 (32768) int16, each one corresponding to the editor IDs 0 through 32767. It is followed by a LE int32 holding the number of IDs (0x8000).
 
-This is followed by 4164 bytes, that relate to the objects currently placed on the map. Nulling this section will cause objects not to load. However, setting each byte to 0xFF seems to work, so it may not be necessary to decode it.
+This is followed by 0x8000 __bits__ (4096 bytes), each one corresponding to IDs 0 through 32767. Setting a bit to 1 will cause the corresponding object to be loaded; setting it to 0 will prevent the object from being loaded.
+
+The meaning of the remaining 68 bytes is unknown. It appears they can be safely nulled.
