@@ -9,10 +9,10 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 4. EDTR - Contains the map name and description, and other data displayed when selecting a map in multiplayer/custom scenario. Contains data for all the Kingdoms, Teams, and Players in the map.
 5. [[MPST|MPST Chunk]] - Map Editor Statistics
 6. [[MGRD|MGRD Chunk]] - Contains the terrain types of each map tile
-7. [[RADR|RADR Chunk]] - Not Required
+7. [[RADR|RADR Chunk]] - Not Required (Chunk can be fully deleted from maps)
 8. [[FTRS|FTRS Chunk]] - Contains a list of all the Features present in the map
-9. [[FIDX|FIDX Chunk]] - Not Required
-10. [[CMPG|CMPG Chunk]] - Not Required
+9. [[FIDX|FIDX Chunk]] - Not Required (Chunk can be fully deleted from maps)
+10. [[CMPG|CMPG Chunk]] - Not Required (Chunk can be fully deleted from maps)
 11. TECH - Contains a list of technologies known by each player
 12. [[GAME|GAME Chunk]] - Contains a list of all editor IDs in use
 13. [[SIM |SIM· Chunk]] - (4th character is a space) Unknown
@@ -21,12 +21,12 @@ Like all of the proprietary file formats used by the game, .TGM is built on the 
 16. [[HROS|HROS Chunk]] - Contains a list of all loaded heroes at each experience level
 17. PLRS - Contains data for each Player (including Independent)
 18. OBJS - Contains a list of every Building or Company on the map, with all of its associated data
-19. OIDX - Not Required
+19. OIDX - Not Required (Chunk can be fully deleted from maps)
 20. [[TRGS|TRGS Chunk]] - Contains Game Triggers
-21. SAIP - Not Required
-22. SAIM - Not Required
-23. TRTY - Not Required
-24. QLOG - Not Required
-25. DLIS - Not Required
-26. ONMS - Not Required
-27. MLOG - Not Required; Contains plain-text logs from the map editor
+21. SAIP - Not Required (Chunk can be fully deleted from maps)
+22. SAIM - Not Required (Chunk can be fully deleted from maps)
+23. TRTY - Not Required (Chunk can be fully deleted from maps)
+24. QLOG - Not Required (Chunk can be fully deleted from maps)
+25. DLIS - Not Required (Chunk can be fully deleted from maps)
+26. ONMS - Not Required (Chunk can be fully deleted from maps)
+27. MLOG - Not Required; Contains plain-text logs from the map editor (Chunk can be fully deleted from maps)
